@@ -1,0 +1,9 @@
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/PathFinderCore.dir
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/PathFinder.dir
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/PathFinderTests.dir
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/PathFinderPhase4Tests.dir
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/PathFinderPhase6Tests.dir
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/PathFinderPhase7Tests.dir
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/test.dir
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/edit_cache.dir
+C:/Users/TANAY/.gemini/antigravity/scratch/PathFinder/build/CMakeFiles/rebuild_cache.dir
